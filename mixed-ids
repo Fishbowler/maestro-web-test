@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Elements with Same ID</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .container {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Page with Duplicate IDs</h1>
+    
+    <div class="container">
+        <h2 id="shared-id">First Heading</h2>
+        <p>This is the first element with the shared ID.</p>
+    </div>
+    
+    <div class="container">
+        <h3 id="shared-id">Second Heading</h3>
+        <p>This is the second element with the same ID.</p>
+    </div>
+    
+    <div class="container">
+        <p id="shared-id">Third Element - Paragraph</p>
+        <p>This paragraph element also uses the same ID.</p>
+    </div>
+    
+    <div class="container">
+        <button id="shared-id">Fourth Element - Button</button>
+        <p>This button also has the same ID as the other elements.</p>
+    </div>
+    
+    <div class="container">
+        <span id="shared-id">Fifth Element - Span</span>
+        <p>This span element completes our collection of elements with duplicate IDs.</p>
+    </div>
+</body>
+</html>
